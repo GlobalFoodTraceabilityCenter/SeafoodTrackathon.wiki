@@ -1,6 +1,6 @@
 ### [Home](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki)    
 1. [About the Global Dialogue on Seafood Traceability](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/AboutGDST)
-2. [Regs, Standards Guidance](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Regulation,-Standards-and-Guidance)    
+2. [Regs, Standards, Guidance](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Regulation,-Standards-and-Guidance)    
     *  [Aquaculture Stewardship Council](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Aquaculture-Stewardship-Council)    
     *  [EU Rules to Combat IUU Fishing](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/EU-Rules-to-Combat-IUU-Fishing)    
     *  [Global Dialogue on Seafood Traceability KDEs](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Global-Dialogue-on-Seafood-Traceability-KDEs)
