@@ -5,6 +5,7 @@ Stemming from the European Commission’s 2002 IUU Action Plan, the Council Regu
 <https://ec.europa.eu/fisheries/sites/fisheries/files/docs/body/cooperation_note_en.pdf>
 
 https://ec.europa.eu/fisheries/cfp/illegal_fishing/info_en
+
 Handbook on Practical Application:
 https://ec.europa.eu/fisheries/sites/fisheries/files/docs/body/handbook_original_en.pdf
 
