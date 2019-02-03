@@ -21,7 +21,7 @@
          * [EPCIS xsd's](https://www.gs1.org/standards/epcis/artifacts/1-2)
          * [GS1 General Specifications](https://www.gs1.org/standards/barcodes-epcrfid-id-keys/gs1-general-specifications)
          * [GS1 Tag Data Standard](https://www.gs1.org/standards/epc-rfid/tds)
-3. [Tools](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Tools)
+3. Tools
     *  [Visibility Workbench](http://www.vizworkbench.com/ui/home)
     *  [Free EPCIS](http://www.freepcis.com/ui/home)
     *  [Oliot Project Overview](http://gs1oliot.github.io/oliot/)
