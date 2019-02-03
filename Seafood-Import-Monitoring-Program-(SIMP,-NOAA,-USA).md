@@ -4,9 +4,7 @@ Data collected from the priority species are input into the International Trade 
 ***
 
 Links to resources and implementation of SIMP requirements
-General Resource page:    
-https://www.iuufishing.noaa.gov/RecommendationsandActions/RECOMMENDATION1415/SIMP.aspx    
-ACE Automated Broker Interface (ABI) and CBP and Trade Automated Interface Requirements (CATAIR):
-https://www.cbp.gov/trade/ace/catair    
-Specific ABI and CATAIR Implementation Guide for SIMP:   
-https://www.cbp.gov/sites/default/files/assets/documents/2017-Oct/Implementation%20Guide%20for%20NMFS%20SIM%209-28-17_v2.pdf    
+* [General Resource Page](https://www.iuufishing.noaa.gov/RecommendationsandActions/RECOMMENDATION1415/SIMP.aspx)       
+* ACE Automated Broker Interface (ABI) and CBP and Trade Automated Interface Requirements (CATAIR): [link](https://www.cbp.gov/trade/ace/catair)    
+* Specific ABI and CATAIR Implementation Guide for SIMP: [link](https://www.cbp.gov/sites/default/files/assets/documents/2017-Oct/Implementation%20Guide%20for%20NMFS%20SIM%209-28-17_v2.pdf)   
+    
