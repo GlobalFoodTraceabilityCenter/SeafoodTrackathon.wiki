@@ -1,4 +1,4 @@
-##Working Group 1: Defining, Aligning and Verifying Key Data Elements
+## Working Group 1: Defining, Aligning and Verifying Key Data Elements
 ### Challenges:
 To identify a basic set of consistently defined key data elements (KDEs) to be routinely collected and associated with seafood products.
 To define/identify authoritative sources of data for seafood KDEs.
