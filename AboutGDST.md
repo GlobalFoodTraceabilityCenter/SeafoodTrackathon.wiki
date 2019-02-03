@@ -1,3 +1,5 @@
+![Global Dialogue](https://traceability-dialogue.org/wp-content/themes/seafooddialogue-2016/images/logo.png)
+
 The Global Dialogue on Seafood Traceability (also referred to as the Dialogue) is an international, business-to-business platform established to advance a unified framework for interoperable seafood traceability practices. The Dialogue brings together a broad spectrum of seafood industry stakeholders from across different parts of the supply chain, as well as relevant civil society experts from diverse regions.
 
 The Dialogue is catalysing the development of interoperable practices that will:
