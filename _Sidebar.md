@@ -4,5 +4,5 @@
     *  [EU Rules to Combat IUU Fishing](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/EU-Rules-to-Combat-IUU-Fishing)    
     *  [Global Dialogue on Seafood Traceability KDEs](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Global-Dialogue-on-Seafood-Traceability-KDEs)
     *  [GS1 Seafood Traceability](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/GS1-Standards)
-    *  [Marine Stewardship Council (MSC)](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Marine-Stewardship-Council)
+    *  [Marine Stewardship Council](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Marine-Stewardship-Council)
     *  [UN FLUX](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/UN-Fisheries-Language-for-Universal-eXchange-(FLUX))
