@@ -1,8 +1,6 @@
 ### [Home](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki)    
 1. [About the Global Dialogue on Seafood Traceability](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/AboutGDST)
-2. Key Data Elements
-    * [Wild Caught KDEs](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/WildCaughtKDEs)
-    * [Aquaculture KDEs](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/AquaKDEs)
+2. [Key Data Element Cross Reference](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
 2. [Regs, Standards, Guidance](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Regulation,-Standards-and-Guidance)    
     *  [Aquaculture Stewardship Council](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Aquaculture-Stewardship-Council)    
     *  [EU Rules to Combat IUU Fishing](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/EU-Rules-to-Combat-IUU-Fishing)    
