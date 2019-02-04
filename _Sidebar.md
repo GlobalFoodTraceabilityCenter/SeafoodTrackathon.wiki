@@ -15,6 +15,9 @@
     *  [Oliot Project Overview](http://gs1oliot.github.io/oliot/)
     *  [Oliot Project Github](https://github.com/gs1oliot/epcis)
     *  [Oliot Project Tutorial](http://14.63.168.75:8080/epcis/)
+    *  [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
+    *  [FlureeDB](https://docs.flur.ee/#welcome)
+    *  [FlureeDB Coffee Supply Chain Example](https://quip.com/Eg8UABGmdH3P)
 5. Documentation for Commercial Systems that Use EPCIS
     *  [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
     *  [Origin Trail](https://github.com/OriginTrail/ot-node)
