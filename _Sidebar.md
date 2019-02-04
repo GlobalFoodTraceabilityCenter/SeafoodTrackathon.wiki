@@ -16,7 +16,7 @@
     *  [Oliot Project Github](https://github.com/gs1oliot/epcis)
     *  [Oliot Project Tutorial](http://14.63.168.75:8080/epcis/)
     *  [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
-    *  [FlureeDB](https://docs.flur.ee/#welcome)
+    *  [FlureeDB Free Blockchain Database](https://docs.flur.ee/#welcome)
     *  [FlureeDB Coffee Supply Chain Example](https://quip.com/Eg8UABGmdH3P)
     *  [FlureeDB Slack Signup](https://launchpass.com/flureedb)
 5. Documentation for Commercial Systems that Use EPCIS
