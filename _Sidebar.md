@@ -19,6 +19,7 @@
     *  [FlureeDB Free Blockchain Database](https://docs.flur.ee/#welcome)
     *  [FlureeDB Coffee Supply Chain Example](https://quip.com/Eg8UABGmdH3P)
     *  [FlureeDB Slack Signup](https://launchpass.com/flureedb)
+    *  [Example Pedigree File, uid Request pw is baguette](http://traceability.wooreq.com/tracking.php?tagNo=0x3b86ff46f66137c00647dcb9916C2D7eC7eC9AEc&txid=0x42482772c35da0a8fb6be0ffd9d1cbafdf1f17f420961797031ced39eecaf102)
 5. Documentation for Commercial Systems that Use EPCIS
     *  [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
     *  [Origin Trail](https://github.com/OriginTrail/ot-node)
