@@ -1,6 +1,8 @@
 ### [Home](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki)    
 1. [About the Global Dialogue on Seafood Traceability](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/AboutGDST)
 2. [Key Data Element Cross Reference](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
+3. Help Videos
+    *  [How to Use Visibility Workbench & FreeEPCIS](https://www.dropbox.com/s/06lrnzms2i42nw1/Screen%20Recording%202019-02-03%20at%205.16.21%20PM.mov?dl=0)
 3. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
 4. Tools
     *  [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
