@@ -18,6 +18,7 @@
     *  [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
     *  [FlureeDB](https://docs.flur.ee/#welcome)
     *  [FlureeDB Coffee Supply Chain Example](https://quip.com/Eg8UABGmdH3P)
+    *  [FlureeDB Slack Signup](https://launchpass.com/flureedb)
 5. Documentation for Commercial Systems that Use EPCIS
     *  [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
     *  [Origin Trail](https://github.com/OriginTrail/ot-node)
