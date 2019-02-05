@@ -1,6 +1,6 @@
 The following are the basic Critical Tracking Events for Seafood Traceability:
 
-### Format for CTES: 
+### Format for CTEs: 
 **Common Name for Event** `EPCIS Event Type - ACTION - bizstep - id's`
 
 ***
