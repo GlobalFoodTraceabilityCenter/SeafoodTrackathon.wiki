@@ -33,3 +33,9 @@ _**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**
 * **Process fish and label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
 * Create pallet label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
 * **Pack and ship cases to Customer** `AggregationEvent - ADD - shipping - Pallet (parent) Cases (children)`
+
+## Wild Caught Traceability Events - Transshipment
+
+* Treat the transship as the dock and processor.  
+* Capture the unload point from GPS (where in the ocean) and store it in readPoint `ObjectEvent - DELETE - unpacking - container`. 
+* Then use `ObjectEvent - OBSERVE - shipping - sourceList & destinationList` to capture the original and new vessel information.
