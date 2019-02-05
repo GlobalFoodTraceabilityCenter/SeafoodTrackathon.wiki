@@ -1,4 +1,4 @@
-# Welcome to the The [GDST](https://traceability-dialogue.org/) Seafood [Trackathon](https://seafood-trackathon.devpost.com/) wiki!
+# Welcome to The [GDST](https://traceability-dialogue.org/) Seafood [Trackathon](https://seafood-trackathon.devpost.com/) wiki!
 
 The global seafood industry is seeking electronic, whole chain, interoperable traceability solutions to reduce or eliminate Illegal, unreported, and unregulated (IUU) fishing.  IUU fishing generally refers to fishing conducted in violation of national laws or internationally agreed conservation and management measures in effect in oceans around the world.
 
