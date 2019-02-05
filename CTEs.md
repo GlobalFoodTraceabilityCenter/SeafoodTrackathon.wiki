@@ -26,7 +26,7 @@ _**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**
 * ID Harvest Container `ObjectEvent - ADD - commissioning - QR URL or GRAI for container`
 * **Catch Fish** `ObjectEvent - ADD - commissioning - QR URL, GTIN/Lot or GTIN/Serial for catch event, Required KDEs listed under Instance Level Master Data (ILMD)`
 * **Harvest Fish into Container** `AggregationEvent - ADD - packing - container (parent) fish (children)`
-* **Landing at Dock** - unload fish from container `ObjectEvent - DELETE - unpack - container`
+* **Landing at Dock** - unload fish from container `ObjectEvent - DELETE - unpack - container` where the readPoint is the dock geo location and bizLocation is the globally unique dock identity
      * alternatively, container may be shipped to next buyer as is, then unloaded by buyer
 * Send fish to Processor `ObjectEvent - OBSERVE - shipping - catch ID`
 * Receive fish at Processor `ObjectEvent - OBSERVE - receiving - catch ID`
