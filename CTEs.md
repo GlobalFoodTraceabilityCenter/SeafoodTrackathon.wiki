@@ -26,7 +26,9 @@ _**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**
 * **Catch Fish** `ObjectEvent - ADD - commissioning - QR URL, GTIN/Lot or GTIN/Serial for catch event, Required KDEs listed under Instance Level Master Data (ILMD)`
 * **Harvest Fish into Container** `AggregationEvent - ADD - packing - container (parent) fish (children)`
 * **Landing at Dock** - unload fish from container `ObjectEvent - DELETE - unpack - container`
+     * alternatively, container may be shipped to next buyer as is, then unloaded by buyer after receiving
 * Send fish to Processor `ObjectEvent - OBSERVE - shipping - catch ID`
+* Receive fish at Processor `ObjectEvent - OBSERVE - receiving - catch ID
 * **Process fish and label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
 * Create pallet label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
 * **Pack and ship cases to Customer** `AggregationEvent - ADD - shipping - Pallet (parent) Cases (children)`
