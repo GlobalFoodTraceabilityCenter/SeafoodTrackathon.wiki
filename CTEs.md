@@ -12,11 +12,11 @@ _**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**
 * Raise Fish on Fish Farm `TransformationEvent - ADD - commissioning - inputs (fish eggs, feed) outputs (mature fish)`
 * ID Harvest Container `ObjectEvent - ADD - commissioning - QR URL or GRAI for container`
 * Harvest Fish into Container `AggregationEvent - ADD - packing - container (parent) fish (children)`
-* Send container of fish to processor `ObjectEvent - OBSERVE - shipping - container - sourceList & destinationList`
-* Receive fish at Processor `ObjectEvent - OBSERVE - receiving - container - sourceList & destinationList`
-* Unpack container of fish at processor `ObjectEvent - DELETE - unpacking - container`
-* **Process fish and label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
-* Create pallet label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
+* Send Container of Fish to Processor `ObjectEvent - OBSERVE - shipping - container - sourceList & destinationList`
+* Receive Fish at Processor `ObjectEvent - OBSERVE - receiving - container - sourceList & destinationList`
+* Unpack Container of Fish at Processor `ObjectEvent - DELETE - unpacking - container`
+* **Process Fish and Label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
+* Create Pallet Label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
 * **Pack and ship cases to Customer** `AggregationEvent - ADD - shipping - Pallet (parent) Cases (children) - sourceList & destinationList`
 
 ***
@@ -28,11 +28,11 @@ _**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**
 * **Harvest Fish into Container** `AggregationEvent - ADD - packing - container (parent) fish (children)`
 * **Landing at Dock** - unload fish from container `ObjectEvent - DELETE - unpack - container` where the readPoint is the dock geo location and bizLocation is the globally unique dock identity
      * alternatively, container may be shipped to next buyer as is, then unloaded by buyer
-* Send fish to Processor `ObjectEvent - OBSERVE - shipping - catch ID - sourceList & destinationList`
-* Receive fish at Processor `ObjectEvent - OBSERVE - receiving - catch ID - sourceList & destinationList`
-* **Process fish and label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
-* Create pallet label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
-* **Pack and ship cases to Customer** `AggregationEvent - ADD - shipping - Pallet (parent) Cases (children) - sourceList & destinationList`
+* Send Fish to Processor `ObjectEvent - OBSERVE - shipping - catch ID - sourceList & destinationList`
+* Receive Fish at Processor `ObjectEvent - OBSERVE - receiving - catch ID - sourceList & destinationList`
+* **Process Fish and Label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
+* Create Pallet Label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
+* **Pack and Ship Cases to Customer** `AggregationEvent - ADD - shipping - Pallet (parent) Cases (children) - sourceList & destinationList`
 
 ## Wild Caught Traceability Events - Transshipment
 
