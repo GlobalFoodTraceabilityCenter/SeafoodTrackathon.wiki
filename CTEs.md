@@ -1,10 +1,11 @@
-The following are the basic Critical Tracking Events for Seafood Traceability:
+## The following are the basic Critical Tracking Events for Seafood Traceability:
 
 ### Format for CTEs: 
 **Common Name for Event** `EPCIS Event Type - ACTION - bizstep - objects`
 
 ***
 ## Aquaculture Traceability Events
+_**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**_
 
 * Receive Feed `ObjectEvent - OBSERVE - receiving - QR URL or GTIN/Lot, GTIN/Serial containers of feed`
 * Fertilize Eggs `ObjectEvent - ADD - commissioning - QR URL or GTIN/Lot for fish eggs`
@@ -13,7 +14,19 @@ The following are the basic Critical Tracking Events for Seafood Traceability:
 * Harvest Fish into Container `AggregationEvent - ADD - packing - container (parent) fish (children)`
 * Send container of fish to processor `ObjectEvent - OBSERVE - shipping - container`
 * Unpack container of fish at processor `ObjectEvent - DELETE - unpacking - container`
-* Process fish and label with GS1-128 Barcoded Case Label `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
+* **Process fish and label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
 * Create pallet label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
-* Pack cases onto pallets labeled with GS1-128 Pallet Tag `AggregationEvent - ADD - packing - Pallet (parent) Cases (children)`
-* Ship Pallet to Customer `ObjectEvent - OBSERVE - shipping - Pallet SSCC`
+* **Pack and ship cases to Customer** `AggregationEvent - ADD - shipping - Pallet (parent) Cases (children)`
+
+***
+## Wild Caught Traceability Events
+_**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**_
+
+* ID Harvest Container `ObjectEvent - ADD - commissioning - QR URL or GRAI for container`
+* **Catch Fish** `ObjectEvent - ADD - commissioning - QR URL, GTIN/Lot or GTIN/Serial for catch event, Required KDEs listed under Instance Level Master Data (ILMD)`
+* **Harvest Fish into Container** `AggregationEvent - ADD - packing - container (parent) fish (children)`
+* **Landing at Dock** - unload fish from container `ObjectEvent - DELETE - unpack - container`
+* Send fish to Processor `ObjectEvent - OBSERVE - shipping - catch ID`
+* **Process fish and label with GS1-128 Barcoded Case Label** `TransformationEvent - ADD - commissioning - inputs (mature fish) outputs (processed fish GTIN+Lot) - Required KDEs listed under Instance Level Master Data (ILMD)`
+* Create pallet label with GS1-128 Barcode `ObjectEvent - ADD - commissioning - Pallet SSCC`
+* **Pack and ship cases to Customer** `AggregationEvent - ADD - shipping - Pallet (parent) Cases (children)`
