@@ -9,13 +9,13 @@ The objective of seafood traceability systems is to keep illegally sourced fish 
 The best way to exclude IUU seafood from legal supply chains is through interoperable electronic traceability systems that span the entire supply chain from harvest to landing to processing and trade.  These systems should enable step-by-step traceability and make it possible to monitor the "mass balance" of each and every harvest and landing. 
 
 The components of a whole chain, interoperable seafood include:    
-* Globally Unique Identifiers for seafood and containers (URLs, GS1 GTIN + Lot, GS1 GTIN + Serial Number, etc.)
-* Standardized Data Carriers (Barcoded Labels, RFID, IoT Devices, etc.)
-* Readers that work with Data Carriers and enable data collection and sharing (IOS and Android based devices)
-* Uniform Key Data Elements and Critical Tracking Events that describe traceability data (examples provided)
-* Master Data to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.)
-* Standard File Formats to enable syntactic interoperability (EPCIS XML)
-* Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP, Email, API, etc.)
+* **Globally Unique Identifiers** for seafood and containers (URLs, GS1 GTIN + Lot, GS1 GTIN + Serial Number, etc.)
+* **Standardized Data Carriers** (Barcoded Labels, RFID, IoT Devices, etc.)
+* **Readers** that work with Data Carriers and enable data collection and sharing (IOS and Android based devices)
+* Uniform **Key Data Elements** and **Critical Tracking Events** that describe traceability data (examples provided)
+* **Master Data** to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.)
+* **Standard File Formats** to enable syntactic interoperability (EPCIS XML)
+* Traceability **data sharing technologies** to connect business systems (EPCIS Query, EDI, Blockchain, FTP, Email, API, etc.)
 
 Resources:
 * [Project to Develop an Interoperable Seafood Traceability Technology Architecture: Issues Brief](https://onlinelibrary.wiley.com/doi/abs/10.1111/1541-4337.12187)
