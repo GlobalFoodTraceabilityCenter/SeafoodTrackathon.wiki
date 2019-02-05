@@ -39,3 +39,6 @@ _**BOLD Indicates Minimum External CTEs Required by Next Point in Supply Chain**
 * Treat the transship as the dock and processor.  
 * Capture the unload point from GPS (where in the ocean) and store it in readPoint `ObjectEvent - DELETE - unpacking - container`. 
 * Then use `ObjectEvent - OBSERVE - shipping - sourceList & destinationList` to capture the original and new vessel information.
+
+***
+## [Example Files](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
