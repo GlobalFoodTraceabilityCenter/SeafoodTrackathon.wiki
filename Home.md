@@ -21,6 +21,7 @@ Resources:
 * [Project to Develop an Interoperable Seafood Traceability Technology Architecture: Issues Brief](https://onlinelibrary.wiley.com/doi/abs/10.1111/1541-4337.12187)
 * [Future of Fish Seafood Traceability Glossary](http://futureoffish.org/content/seafood-traceability-glossary-guide-terms-technologies-and-topics)
 * [GS1 Traceability](https://www.gs1.org/traceability-retail)
+* [GS1 Traceability Schema](https://www.gs1.org/docs/traceability/Tracebility%20Schema%20v7b.pdf)
 
 
 
