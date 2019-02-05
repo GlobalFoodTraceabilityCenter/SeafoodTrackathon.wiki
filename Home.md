@@ -20,6 +20,7 @@ The components of a whole chain, interoperable seafood include:
 Resources:
 * [Project to Develop an Interoperable Seafood Traceability Technology Architecture: Issues Brief](https://onlinelibrary.wiley.com/doi/abs/10.1111/1541-4337.12187)
 * [Future of Fish Seafood Traceability Glossary](http://futureoffish.org/content/seafood-traceability-glossary-guide-terms-technologies-and-topics)
+* [GS1 Traceability](https://www.gs1.org/traceability-retail)
 
 
 
