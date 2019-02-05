@@ -15,7 +15,7 @@ The components of a whole chain, interoperable seafood include:
 * Uniform Key Data Elements and Critical Tracking Events that describe traceability data (examples provided)
 * Master Data to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.)
 * Standard File Formats to enable syntactic interoperability (EPCIS XML)
-* Traceability data sharing technologies to connect business systems
+* Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP, Email, API, etc.)
 
 Resources:
 * [Project to Develop an Interoperable Seafood Traceability Technology Architecture: Issues Brief](https://onlinelibrary.wiley.com/doi/abs/10.1111/1541-4337.12187)
