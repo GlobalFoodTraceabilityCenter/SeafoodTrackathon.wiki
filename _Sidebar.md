@@ -1,7 +1,7 @@
 ### [Home](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki)    
 1. [About the Global Dialogue on Seafood Traceability](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/AboutGDST)
 2. CTEs and KDEs    
-    * [Key Data Element Cross Reference](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
+    * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
     * [Critical Tracking Events](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/CTEs)
 3. Help Videos
     *  [How to Use Visibility Workbench & FreeEPCIS](https://www.dropbox.com/s/06lrnzms2i42nw1/Screen%20Recording%202019-02-03%20at%205.16.21%20PM.mov?dl=0)
