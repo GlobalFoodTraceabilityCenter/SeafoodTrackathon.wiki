@@ -9,6 +9,8 @@
     * [Journal of Food Science Supplement: Collaborating on Interoperable Full-Chain Food Traceability](https://onlinelibrary.wiley.com/toc/17503841/82/S1)
 4. Help Videos
     *  [How to Use Visibility Workbench & FreeEPCIS](https://www.dropbox.com/s/06lrnzms2i42nw1/Screen%20Recording%202019-02-03%20at%205.16.21%20PM.mov?dl=0)
+    *  [EPCIS Overview Part 1](https://www.dropbox.com/s/mzy1j2j4cnkp8n4/Screen%20Recording%202019-02-07%20at%203.12.50%20PM.mov?dl=0)
+    *  [EPCIS Overview Part 2](https://www.dropbox.com/s/p4f9mk1c14vzoee/Screen%20Recording%202019-02-07%20at%203.30.48%20PM.mov?dl=0)
 5. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
 6. Tools
     *  [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
@@ -22,9 +24,8 @@
     *  [Oliot Project Github](https://github.com/gs1oliot/epcis)
     *  [Oliot Project Tutorial](http://14.63.168.75:8080/epcis/)
     *  [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
-    *  [FlureeDB Free Blockchain Database](https://docs.flur.ee/#welcome)
-    *  [FlureeDB Coffee Supply Chain Example](https://quip.com/Eg8UABGmdH3P)
-    *  [FlureeDB Slack Signup](https://launchpass.com/flureedb)
+    *  [FlureeDB Free Blockchain Database](https://quip.com/82TgAA8vXrQX)
+    *  [Global Fishing Watch Map & Data](https://globalfishingwatch.org/map-and-data/)
     *  [Example Pedigree File, uid Request pw is baguette](http://traceability.wooreq.com/tracking.php?tagNo=0x3b86ff46f66137c00647dcb9916C2D7eC7eC9AEc&txid=0x42482772c35da0a8fb6be0ffd9d1cbafdf1f17f420961797031ced39eecaf102)
 7. Documentation for Commercial Systems that Use EPCIS
     *  [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
