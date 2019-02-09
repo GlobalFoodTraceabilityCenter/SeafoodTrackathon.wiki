@@ -3,10 +3,14 @@
 2. CTEs and KDEs    
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
     * [Critical Tracking Events](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/CTEs)
-3. Help Videos
+3. Global Food Traceability Center Resources
+    * [IFT Food Safety Modernization Act Pilot on Food Traceability](http://www.ift.org/gftc/~/media/Knowledge%20Center/Focus%20Areas/Traceability/IFT_FDA_ProductTracingPilotsFinalReport.pdf)
+    * [Guidance Document on the Best Practices in Food Traceability](https://onlinelibrary.wiley.com/doi/full/10.1111/1541-4337.12103)
+    * [Journal of Food Science Supplement: Collaborating on Interoperable Full-Chain Food Traceability](https://onlinelibrary.wiley.com/toc/17503841/82/S1)
+4. Help Videos
     *  [How to Use Visibility Workbench & FreeEPCIS](https://www.dropbox.com/s/06lrnzms2i42nw1/Screen%20Recording%202019-02-03%20at%205.16.21%20PM.mov?dl=0)
-3. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
-4. Tools
+5. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
+6. Tools
     *  [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
     *  [EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
     *  [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
@@ -22,10 +26,10 @@
     *  [FlureeDB Coffee Supply Chain Example](https://quip.com/Eg8UABGmdH3P)
     *  [FlureeDB Slack Signup](https://launchpass.com/flureedb)
     *  [Example Pedigree File, uid Request pw is baguette](http://traceability.wooreq.com/tracking.php?tagNo=0x3b86ff46f66137c00647dcb9916C2D7eC7eC9AEc&txid=0x42482772c35da0a8fb6be0ffd9d1cbafdf1f17f420961797031ced39eecaf102)
-5. Documentation for Commercial Systems that Use EPCIS
+7. Documentation for Commercial Systems that Use EPCIS
     *  [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
     *  [Origin Trail](https://github.com/OriginTrail/ot-node)
-6. [Regs, Standards, Guidance](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Regulation,-Standards-and-Guidance)    
+8. [Regs, Standards, Guidance](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Regulation,-Standards-and-Guidance)    
     *  [Aquaculture Stewardship Council](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Aquaculture-Stewardship-Council)    
     *  [EU Rules to Combat IUU Fishing](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/EU-Rules-to-Combat-IUU-Fishing)    
     *  [Global Dialogue on Seafood Traceability KDEs](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Global-Dialogue-on-Seafood-Traceability-KDEs)
