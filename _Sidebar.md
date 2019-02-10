@@ -38,6 +38,8 @@
     *  [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
     *  [FlureeDB Free Blockchain Database](https://quip.com/82TgAA8vXrQX)
     *  [Global Fishing Watch Map & Data](https://globalfishingwatch.org/map-and-data/)
+    *  [FAO Blue Bridge](http://www.bluebridge-vres.eu/)
+    *  [Marine Traffic](https://www.marinetraffic.com)
     *  [Example Pedigree File, uid Request pw is baguette](http://traceability.wooreq.com/tracking.php?tagNo=0x3b86ff46f66137c00647dcb9916C2D7eC7eC9AEc&txid=0x42482772c35da0a8fb6be0ffd9d1cbafdf1f17f420961797031ced39eecaf102)
 7. Documentation for Commercial Systems that Use EPCIS
     *  [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
