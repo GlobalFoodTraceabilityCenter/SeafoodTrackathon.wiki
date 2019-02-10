@@ -1,7 +1,6 @@
 <p>Organization: Global Dialogue on Seafood Traceability</p>
-<p>Name: Andy Kennedy</p>
-<p>Additional Expert: GS1</p>
-<p>Email: akennedy@ift.org, tburke@ift.org</p>
+<p>Name: Andy Kennedy, akennedy@ift.org</p>
+<p>Additional Expert: Gena Morgan, GMorgan@gs1us.org</p>
 
 ## Challenge Statement:
 Businesses up and down the seafood supply chain use a number of different scannable codes and objects to identify and assign attributes to products and pallets. There is a need to develop a tool or set of tools to enable creation, registration and usage of identifiers for universal seafood traceability.
