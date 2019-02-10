@@ -2,14 +2,14 @@
 1. [About the Global Dialogue on Seafood Traceability](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/AboutGDST)
 
 2. [Challenge Statements](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Challenge-Statements)
-    * EPCIS Query Utilizing the Public Blockchain
-    * Incentivizing Upstream Seafood Traceability Data Collection and Dissemination
+    * [EPCIS Query Utilizing the Public Blockchain](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/EPCIS-Query-Utilizing-the-Public-Blockchain)
+    * [Incentivizing Upstream Seafood Traceability Data Collection and Dissemination](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Incentivizing-Upstream-Seafood-Traceability-Data-Collection-and-Dissemination)
     * [Catch Area Tokenization](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Catch-Area-Tokenization)
     * [Data Entry Validation](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Data-Entry-Validation)
     * [Data Conversion Tools](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Data-Conversion-Tools)
-    * Data Capture Application for Vessel Captains
-    * Non-GS1 Identifiers: develop intuitive, easy to use solutions for interoperability between GS1 and non-GS1 keys
-    * Interoperability and Data Exchange Between Traceability Systems
+    * [Data Capture Application for Vessel Captains](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Data-Capture-Application-for-Vessel-Captains)
+    * [Non-GS1 Identifiers: develop intuitive, easy to use solutions for interoperability between GS1 and non-GS1 keys](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Non-GS1-Identifiers:-develop-intuitive,-easy-to-use-solutions-for-interoperability-between-GS1-and-non-GS1-keys)
+    * [Interoperability and Data Exchange Between Traceability Systems](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Interoperability-and-Data-Exchange-Between-Traceability-Systems)
 
 2. CTEs and KDEs    
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
