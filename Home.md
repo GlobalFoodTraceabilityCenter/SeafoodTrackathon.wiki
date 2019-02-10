@@ -1,5 +1,13 @@
 # Welcome to The [GDST](https://traceability-dialogue.org/) Seafood [Trackathon](https://seafood-trackathon.devpost.com/) wiki!
 
+<hr></hr>
+<p><strong>Hackathon Location</strong></p>
+
+Rangsit 1 at the Centara Grand Central Plaza Ladprao Bangkok Hotel (Bangkok, Thailand)
+
+Directions: After entering the lobby, take a left and continue past the ballroom until you reach a staircase. Take the staircase down a level. Rangsit 1 is on the left, just past the reception area.
+<hr></hr>
+
 The global seafood industry is seeking electronic, whole chain, interoperable traceability solutions to reduce or eliminate Illegal, unreported, and unregulated (IUU) fishing.  IUU fishing generally refers to fishing conducted in violation of national laws or internationally agreed conservation and management measures in effect in oceans around the world.
 
 IUU fishing can include fishing without a license or quota for certain species, unauthorized transshipments to cargo vessels, failing to report catches or making false reports, keeping undersized fish or fish that are otherwise protected by regulations, fishing in closed areas or during closed seasons, and using prohibited fishing gear.
@@ -22,7 +30,6 @@ Resources:
 * [Future of Fish Seafood Traceability Glossary](http://futureoffish.org/content/seafood-traceability-glossary-guide-terms-technologies-and-topics)
 * [GS1 Traceability](https://www.gs1.org/traceability-retail)
 * [GS1 Traceability Schema](https://www.gs1.org/docs/traceability/Tracebility%20Schema%20v7b.pdf)
-
 
 
 
