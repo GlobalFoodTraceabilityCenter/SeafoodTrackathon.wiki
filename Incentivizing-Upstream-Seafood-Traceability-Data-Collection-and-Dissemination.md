@@ -17,3 +17,7 @@ Pedigree, at minimum, includes catch and landing critical tracking events (CTE) 
 ### Resources:
 * See example pedigree files and EPCIS information at https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki
 * See example of an asset tracking app on the Consensys lab https://viant.io/
+* Smart contracts – I am getting some links to ethereum projects that can support this.
+* Fishcoin has explored the use of tokenizing traceability information https://fishcoin.co 
+* Seafood Commons is an experimental decentralized traceability initiative https://seafoodcommons.org/about
+* haratoken.io
