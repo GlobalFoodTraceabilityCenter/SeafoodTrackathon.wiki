@@ -32,6 +32,10 @@ Resources:
 * [GS1 Traceability Schema](https://www.gs1.org/docs/traceability/Tracebility%20Schema%20v7b.pdf)
 
 
+<hr></hr>
 
+### [Link to Challenge Statements](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Challenge-Statements)
+
+<hr></hr>
 
 
