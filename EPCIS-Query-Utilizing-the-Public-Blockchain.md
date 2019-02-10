@@ -1,5 +1,6 @@
 <p>Organization: Global Dialogue on Seafood Traceability</p>
-<p>Name: Thomas Burke</p>
+<p>Challenge Owner Name: Thomas Burke</p>
+<p>Additional Expert: Jim Lynch</p>
 <p>Email: akennedy@ift.org, tburke@ift.org</p>
 
 ## Challenge Statement:
