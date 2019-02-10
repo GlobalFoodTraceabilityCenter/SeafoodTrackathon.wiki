@@ -10,6 +10,7 @@
     * [Data Capture Application for Vessel Captains](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Data-Capture-Application-for-Vessel-Captains)
     * [Non-GS1 Identifiers: develop intuitive, easy to use solutions for interoperability between GS1 and non-GS1 keys](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Non-GS1-Identifiers:-develop-intuitive,-easy-to-use-solutions-for-interoperability-between-GS1-and-non-GS1-keys)
     * [Interoperability and Data Exchange Between Traceability Systems](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Interoperability-and-Data-Exchange-Between-Traceability-Systems)
+    * [Crew Observer Photographic Protocol Application (COPPA)](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Crew-Observer-Photographic-Protocol-Application-(COPPA))
 
 2. CTEs and KDEs    
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
