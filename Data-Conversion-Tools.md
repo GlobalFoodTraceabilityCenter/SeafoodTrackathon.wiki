@@ -16,7 +16,19 @@ One challenge to creating interoperable traceability systems is that traceabilit
 * EPCIS XML to EDI
 
 ### Resources:
-* [EPCIS Standard 1.2](https://www.gs1.org/sites/default/files/docs/epc/EPCIS-Standard-1.2-r-2016-09-29.pdf)
-* [EPCIS and CBV (Core Business Vocabulary) Implementation Guide](https://www.gs1.org/docs/epc/EPCIS_Guideline.pdf)
-* [Ethereum](https://www.ethereum.org)
-* [BUL KDE v4](https://www.dropbox.com/sm/password?cont=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fhur9vutc3l888uz%2FGDST%2520WG2%2520Pilot%2520EPCIS%2520-%2520KDE%2520Xref.xlsx%3Fdl%3D0&content_id=AJa1G7xp8yh6cq6J08QsnUgMLqjYZlY-kJE)
+* Trackathon Resource Dropbox https://www.dropbox.com/sh/phykeh2btihzv4u/AADetM1wrz8j2NjphvBT23X-a?dl=0
+* GDST Interoperability Guidance
+* EPCIS and CBV Standards
+* GS1 Seafood Guide
+* Example EPCIS datasets from pilot project
+* Example Spreadsheet formats
+* Global Fishing Watch (https://globalfishingwatch.org/datasets-and-code/) 
+* EU FLUX https://ec.europa.eu/fisheries/cfp/control/technologies_en
+* US SIMP https://www.cbp.gov/document/guidance/nmfs-simp-message-set
+* Example from IBM Food Trust: https://github.com/IBM/IFT-Developer-Zone/wiki/tools 
+* EPCIS Visibility Workbench: http://www.vizworkbench.com/ui/home
+* EPCIS Database for testing: http://www.freepcis.com/ui/home
+* OLIOT EPCIS Project: http://gs1oliot.github.io/oliot/
+* OLIOT EPCIS Github: https://github.com/JaewookByun/epcis
+* OLIOT EPCIS Tutorial and Test Server: http://14.63.168.75:8080/epcis/ 
+* EDI 105 Transaction Example for SEAFOOD (GS1/NFI Pilot)
