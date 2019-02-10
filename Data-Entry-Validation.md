@@ -1,5 +1,5 @@
 <p>Organization: Global Dialogue on Seafood Traceability</p>
-<p>Name: Andy Kennedy and Thomas Burke</p>
+<p>Name: Andy Kennedy</p>
 <p>Email: akennedy@ift.org, tburke@ift.org</p>
 
 ## Challenge Statement: 
