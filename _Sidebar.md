@@ -27,7 +27,7 @@
     *  [EPCIS Overview Part 2](https://www.dropbox.com/s/p4f9mk1c14vzoee/Screen%20Recording%202019-02-07%20at%203.30.48%20PM.mov?dl=0)
 7. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
 8. Tools
-    *  [JSON EPCIS Formatter] (https://mimasu.nl/)
+    *  [JSON EPCIS Formatter](https://mimasu.nl/)
     *  [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
     *  [EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
     *  [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
