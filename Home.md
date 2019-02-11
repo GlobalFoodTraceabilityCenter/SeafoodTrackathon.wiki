@@ -8,7 +8,9 @@ Rangsit 1 at the Centara Grand Central Plaza Ladprao Bangkok Hotel (Bangkok, Tha
 Directions: After entering the lobby, take a left and continue past the ballroom until you reach a staircase. Take the staircase down a level. Rangsit 1 is on the left, just past the reception area.
 <hr></hr>
 
-[Canned Tuna Scenario: Chicken of the Sea Process](https://www.youtube.com/watch?v=OVqg-2N9NU0)
+[Canned Tuna Scenario 1950's: Chicken of the Sea Process](https://www.youtube.com/watch?v=OVqg-2N9NU0)
+
+[Tuna Fishing Technology Today](https://youtu.be/RGBR4laemrw)
 
 [Metro ProTrace](https://www.metro.de/unternehmen/nachhaltigkeit/pro-trace)
 ***
