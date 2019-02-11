@@ -9,6 +9,4 @@ Fishing trips need to be documented for compliance with various regulations in c
 There is a need to simplify the collection and collation of fishing trip data to produce uniform trip documents and trip maps that meet pre-defined criteria. Ideally, a device application would be developed that can be easily downloaded, installed and used on a smart phone to collect, collate and produce fishing trip maps and trip documents. The app should provide a simple user interface using icons and buttons that enable automatic trip report population and allows users to upload coordinates, photos and other supporting materials to be attached to the trip documentation. Photo documentation of catch species can also be verified by experts post-trip.
 
 ### Possible Solution:
-
-
-### Resources:
+[See linked file](https://www.dropbox.com/s/3637d8wj71uaht7/CREW%20OBSERVER%20APPLICATION%20DESIGN_challenge%20statement.docx?dl=0)
