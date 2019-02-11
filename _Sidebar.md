@@ -12,7 +12,7 @@
     * [Interoperability and Data Exchange Between Traceability Systems](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Interoperability-and-Data-Exchange-Between-Traceability-Systems)
     * [Crew Observer Photographic Protocol Application (COPPA)](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Crew-Observer-Photographic-Protocol-Application-(COPPA))
 
-3. [Presentation](https://www.dropbox.com/home/GDST%20(Global%20Dialogue)/15%20-%20WG2/Hackathon/Day%201%20presentations?preview=Hackathon+Day+1+Final+Presentation.pptx)
+3. [Presentations on GDST, Key Data Elements, and Other Background](https://www.dropbox.com/home/GDST%20(Global%20Dialogue)/15%20-%20WG2/Hackathon/Day%201%20presentations?preview=Hackathon+Day+1+Final+Presentation.pptx)
 
 4. CTEs and KDEs    
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
