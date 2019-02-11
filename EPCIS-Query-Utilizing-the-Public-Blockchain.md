@@ -1,7 +1,6 @@
 <p>Organization: Global Dialogue on Seafood Traceability</p>
-<p>Challenge Owner Name: Thomas Burke</p>
-<p>Additional Expert: Jim Lynch</p>
-<p>Email: akennedy@ift.org, tburke@ift.org</p>
+<p>Challenge Owner Name: Thomas Burke tburke@ift.org</p>
+<p>Additional Experts: Jim Lynch JLynch@gs1us.org, Gena Morgan GMorgan@gs1us.org </p>
 
 ## Challenge Statement:
 To enable universal, global interoperability there is an opportunity for a portal to store, search and access EPCIS data in XML format on the open, public blockchain.
