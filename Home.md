@@ -8,6 +8,9 @@ Rangsit 1 at the Centara Grand Central Plaza Ladprao Bangkok Hotel (Bangkok, Tha
 Directions: After entering the lobby, take a left and continue past the ballroom until you reach a staircase. Take the staircase down a level. Rangsit 1 is on the left, just past the reception area.
 <hr></hr>
 
+[Canned Tuna Scenario: Chicken of the Sea Process](https://www.youtube.com/watch?v=OVqg-2N9NU0)
+***
+
 The global seafood industry is seeking electronic, whole chain, interoperable traceability solutions to reduce or eliminate Illegal, unreported, and unregulated (IUU) fishing.  IUU fishing generally refers to fishing conducted in violation of national laws or internationally agreed conservation and management measures in effect in oceans around the world.
 
 IUU fishing can include fishing without a license or quota for certain species, unauthorized transshipments to cargo vessels, failing to report catches or making false reports, keeping undersized fish or fish that are otherwise protected by regulations, fishing in closed areas or during closed seasons, and using prohibited fishing gear.
