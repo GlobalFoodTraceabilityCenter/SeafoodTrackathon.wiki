@@ -12,19 +12,21 @@
     * [Interoperability and Data Exchange Between Traceability Systems](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Interoperability-and-Data-Exchange-Between-Traceability-Systems)
     * [Crew Observer Photographic Protocol Application (COPPA)](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Crew-Observer-Photographic-Protocol-Application-(COPPA))
 
-2. CTEs and KDEs    
+3. [Presentation](https://www.dropbox.com/home/GDST%20(Global%20Dialogue)/15%20-%20WG2/Hackathon/Day%201%20presentations?preview=Hackathon+Day+1+Final+Presentation.pptx)
+
+4. CTEs and KDEs    
     * [Key Data Element Cross Reference (PW Required)](https://www.dropbox.com/s/hur9vutc3l888uz/GDST%20WG2%20Pilot%20EPCIS%20-%20KDE%20Xref.xlsx?dl=0)
     * [Critical Tracking Events](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/CTEs)
-3. Global Food Traceability Center Resources
+5. Global Food Traceability Center Resources
     * [IFT Food Safety Modernization Act Pilot on Food Traceability](http://www.ift.org/gftc/~/media/Knowledge%20Center/Focus%20Areas/Traceability/IFT_FDA_ProductTracingPilotsFinalReport.pdf)
     * [Guidance Document on the Best Practices in Food Traceability](https://onlinelibrary.wiley.com/doi/full/10.1111/1541-4337.12103)
     * [Journal of Food Science Supplement: Collaborating on Interoperable Full-Chain Food Traceability](https://onlinelibrary.wiley.com/toc/17503841/82/S1)
-4. Help Videos
+6. Help Videos
     *  [How to Use Visibility Workbench & FreeEPCIS](https://www.dropbox.com/s/06lrnzms2i42nw1/Screen%20Recording%202019-02-03%20at%205.16.21%20PM.mov?dl=0)
     *  [EPCIS Overview Part 1](https://www.dropbox.com/s/mzy1j2j4cnkp8n4/Screen%20Recording%202019-02-07%20at%203.12.50%20PM.mov?dl=0)
     *  [EPCIS Overview Part 2](https://www.dropbox.com/s/p4f9mk1c14vzoee/Screen%20Recording%202019-02-07%20at%203.30.48%20PM.mov?dl=0)
-5. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
-6. Tools
+7. [Sample Files (PW Required)](https://www.dropbox.com/sh/ycrck22sxhpge0a/AAB7IQhoJ0843crefLkl1iOZa?dl=0)
+8. Tools
     *  [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
     *  [EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
     *  [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
@@ -43,10 +45,10 @@
     *  [FAO Blue Bridge](http://www.bluebridge-vres.eu/)
     *  [Marine Traffic](https://www.marinetraffic.com/)
     *  [Example Pedigree File, uid Request pw is baguette](http://traceability.wooreq.com/tracking.php?tagNo=0x3b86ff46f66137c00647dcb9916C2D7eC7eC9AEc&txid=0x42482772c35da0a8fb6be0ffd9d1cbafdf1f17f420961797031ced39eecaf102)
-7. Documentation for Commercial Systems that Use EPCIS
+9. Documentation for Commercial Systems that Use EPCIS
     *  [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
     *  [Origin Trail](https://github.com/OriginTrail/ot-node)
-8. [Regs, Standards, Guidance](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Regulation,-Standards-and-Guidance)    
+10. [Regs, Standards, Guidance](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Regulation,-Standards-and-Guidance)    
     *  [Aquaculture Stewardship Council](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Aquaculture-Stewardship-Council)    
     *  [EU Rules to Combat IUU Fishing](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/EU-Rules-to-Combat-IUU-Fishing)    
     *  [Global Dialogue on Seafood Traceability KDEs](https://github.com/GlobalFoodTraceabilityCenter/SeafoodTrackathon/wiki/Global-Dialogue-on-Seafood-Traceability-KDEs)
