@@ -14,7 +14,7 @@ Directions: After entering the lobby, take a left and continue past the ballroom
 
 [Chicken Of The Sea Traceability Web Site](https://chickenofthesea.com/trace/8kd1d-s64n)
 
-[Metro ProTrace](https://www.metro.de/unternehmen/nachhaltigkeit/pro-trace)
+[Metro ProTrace](http://protrace.metro.de/en/gb/product/e/08718868522429/310818)
 ***
 
 The global seafood industry is seeking electronic, whole chain, interoperable traceability solutions to reduce or eliminate Illegal, unreported, and unregulated (IUU) fishing.  IUU fishing generally refers to fishing conducted in violation of national laws or internationally agreed conservation and management measures in effect in oceans around the world.
