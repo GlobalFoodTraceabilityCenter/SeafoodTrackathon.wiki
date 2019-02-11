@@ -12,6 +12,8 @@ Directions: After entering the lobby, take a left and continue past the ballroom
 
 [Tuna Fishing Technology Today](https://youtu.be/RGBR4laemrw)
 
+[Chicken Of The Sea Traceability Web Site](https://chickenofthesea.com/trace)
+
 [Metro ProTrace](https://www.metro.de/unternehmen/nachhaltigkeit/pro-trace)
 ***
 
